@@ -1,1 +1,1 @@
-Welcome to the orocommerce wiki!
+Welcome to the OroCommerce wiki!
